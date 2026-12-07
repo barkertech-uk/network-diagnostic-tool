@@ -15,7 +15,7 @@ A lightweight command-line diagnostic script built with Python's standard librar
 ## Installation & Usage
 1. Clone the repository:
    ```bash
-   git clone https://github.com
+   git clone https://github.com/barkertech-uk/network-diagnostic-tool.git
    cd network-diagnostic-tool
    ```
 2. Run the diagnostic script:
